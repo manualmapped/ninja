@@ -509,7 +509,7 @@ build out4 : cat in4
 
         self._test_expected_error(plan, '-t compdb-targets',
 '''ninja: error: compdb-targets expects the name of at least one target
-usage: ninja -t compdb [-hx] target [targets]
+usage: ninja -t compdb-targets [-hx] target [targets]
 
 options:
   -h     display this help message

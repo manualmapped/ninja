@@ -1320,7 +1320,7 @@ int NinjaMain::ToolCompilationDatabaseForTargets(const Options* options,
   switch (compdb.action) {
   case CompdbTargets::Action::kDisplayHelpAndExit: {
     printf(
-        "usage: ninja -t compdb [-hx] target [targets]\n"
+        "usage: ninja -t compdb-targets [-hx] target [targets]\n"
         "\n"
         "options:\n"
         "  -h     display this help message\n"
